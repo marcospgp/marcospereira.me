@@ -107,7 +107,7 @@ Published a C# binding for Valve's C++ Steamworks SDK that calls its native libr
 
 Published a Unity Asset Store tool that cuts a mesh's vertex count in real time as a slider moves.
 
-### [Neural cellular automata for ARC](https://marcospereira.me/2020/11/01/ml-collective-arc/) · 2020 to 2021
+### [Neural cellular automata for ARC](https://marcospereira.me/2020/11/01/ml-collective-arc/) · 2020
 
 Applied neural cellular automata to the Abstraction and Reasoning Corpus at the [Machine Learning Collective](https://mlcollective.org/).
 
