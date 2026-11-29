@@ -115,9 +115,15 @@ Bachelor's in Software Engineering, Universidade do Minho, 2015 to 2018.
 
 ## Projects
 
-- Published [Polygon Reducer](https://marcospereira.me/2022/01/10/i-just-published-polygon-reducer-on-the-unity-asset-store/), a mesh optimization tool, on the Unity Asset Store.
-- [Applied neural cellular automata to the Abstraction and Reasoning Corpus](https://marcospereira.me/2020/11/01/ml-collective-arc/) at the [Machine Learning Collective](https://mlcollective.org/), 2020 to 2021.
+- Built [Chainference](https://github.com/marcospgp/chainference), a marketplace where GPU owners sell inference on open language models, with each request staked, locked and paid out by a Solana program in Rust.
+- Published [tinyORM](https://github.com/marcospgp/tinyORM), a TypeScript ORM that migrates data as it is read, so one app can keep the same models in the browser and in a cloud database, in a core under 100 lines with no dependencies.
+- Published [steamworksnt](https://github.com/marcospgp/steamworksnt), a C# binding for Valve's C++ Steamworks SDK that calls its native libraries directly through P/Invoke and dispatches Steam's callbacks by hand every frame.
 - [Derived backpropagation and implemented a neural network from scratch](https://marcospereira.me/2022/08/18/backpropagation-from-scratch/).
+- Published [Polygon Reducer](https://marcospereira.me/2022/01/10/i-just-published-polygon-reducer-on-the-unity-asset-store/) on the Unity Asset Store, a tool that cuts a mesh's vertex count in real time as a slider moves.
+- [Applied neural cellular automata to the Abstraction and Reasoning Corpus](https://marcospereira.me/2020/11/01/ml-collective-arc/) at the [Machine Learning Collective](https://mlcollective.org/).
+- Published [Twitter Infinite Scroll Disabler](https://github.com/marcospgp/twitter-infinite-scroll-disabler), a browser extension that replaces Twitter's infinite scroll with a "show more" button.
+- Built [Watch Together](https://github.com/marcospgp/watch-together), a Chrome extension and Node.js server that syncs play and pause across a room of viewers on a streaming site.
+- Built a game engine from scratch in plain JavaScript, and made [Flappy Goat](https://github.com/marcospgp/flappygoat), a browser game, on it.
 
 ## Links
 
