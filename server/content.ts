@@ -21,6 +21,18 @@ const marked = new Marked(
       return hljs.highlightAuto(code).value;
     },
   }),
+  {
+    renderer: {
+      // A heading written "Title · years", as on the resume, renders its years
+      // in their own muted style, so a skimming reader tells them apart.
+      heading({ tokens, depth }) {
+        const html = this.parser.parseInline(tokens);
+        const match = html.match(/^(.*) · ([^<]+)$/);
+        if (!match) return false;
+        return `<h${depth}>${match[1]}<span class="heading-years">${match[2]}</span></h${depth}>\n`;
+      },
+    },
+  },
 );
 
 export type Post = {

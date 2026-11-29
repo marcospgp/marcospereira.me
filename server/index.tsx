@@ -55,6 +55,15 @@ h1, h2, h3, h4, h5, h6 {
 h1 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 0.75rem; }
 h2 { font-size: 1.2rem; margin-top: 2rem; margin-bottom: 0.5rem; }
 h3 { font-size: 1.1rem; margin-top: 1.75rem; margin-bottom: 0.5rem; }
+.heading-years {
+  margin-left: 0.6rem;
+  white-space: nowrap;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #8a8a8a;
+  font-variant-numeric: tabular-nums;
+}
 p { margin-bottom: 1rem; }
 ul, ol { margin-bottom: 1rem; padding-left: 1.5rem; }
 li { margin-bottom: 0.25rem; }
