@@ -374,7 +374,6 @@ app.get("/", (c) => {
       </div>
       <div class={topLinks}>
         <a href="/about-me">About</a>
-        <a href="/resume">Resume</a>
         <a href="https://x.com/voxelbased">X</a>
         <a href="https://github.com/marcospgp">GitHub</a>
         <a href="https://www.linkedin.com/in/marcosrafaelpereira/">LinkedIn</a>
@@ -466,7 +465,7 @@ app.get("/:year/:month/:day/:slug/", (c) => {
   );
 });
 
-// Static pages (notes, concepts, resume, about). The homepage links about and resume, the rest are reached by direct URL.
+// Static pages (notes, concepts, resume, about). The homepage links only about, so the resume is reached by direct URL, for the job platforms that cite it.
 for (const page of pages) {
   app.get(page.path, (c) =>
     c.html(
